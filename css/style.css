@@ -57,6 +57,33 @@ body {
 /* ****************************** */
 /* GENERAL REUSABLE COMPONENT */
 /* ****************************** */
+
+/* CONTAINER & GRID */
+.container {
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  gap: 9.6rem;
+  /* grid-template-columns: repeat(2, 1fr); */
+  /* (2, 1fr) is the same as write (1fr, 1fr) */
+}
+
+.grid--2-cols {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid--3-cols {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid--4-cols {
+  grid-template-columns: repeat(4, 1fr);
+}
+/* HEADING */
 .heading-primary {
   font-size: 5.2rem;
   font-weight: 700;
@@ -65,6 +92,8 @@ body {
   letter-spacing: -0.5px;
   margin-bottom: 3.2rem;
 }
+
+/* BUTTON */
 
 .btn:link,
 .btn:visited {
@@ -110,6 +139,7 @@ body {
 .margin-right-sm {
   margin-right: 1.6rem !important;
 }
+
 /* ****************************** */
 /* HEADER */
 /* ****************************** */
@@ -232,3 +262,32 @@ body {
   color: #cf711f;
   font-weight: 700;
 }
+
+/* ****************************** */
+/* HOW IT WORK SECTION */
+/* ****************************** */
+.section-how {
+  padding: 9.6rem 0;
+  background-color: orangered;
+}
+
+/* BACKGROUND COLOR VIEW FOR TEST GRID SETUP*/
+/* note */
+/* .section-how div div {
+  padding: 100px;
+  font-size: 50px;
+  background-color: #333;
+} */
+
+/* .section-how .container div:nth-child(1) {
+  background-color: aqua;
+}
+.section-how .container div:nth-child(2) {
+  background-color: blue;
+}
+.section-how .container div:nth-child(3) {
+  background-color: violet;
+}
+.section-how .container div:nth-child(4) {
+  background-color: yellow;
+} */
