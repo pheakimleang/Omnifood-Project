@@ -35,6 +35,8 @@ paragraph default: 1.6
 
  #--- BORDER-RADIUS
  default: 9px
+ medium: 11px
+ 
 
  #--- WHITESPACE
     SPACING SYSTEM (px) 
@@ -186,4 +188,8 @@ body {
 
 .margin-right-sm {
   margin-right: 1.6rem !important;
+}
+
+strong {
+  font-weight: 500;
 }
