@@ -78,13 +78,28 @@ body {
   margin: 0 auto;
   /* align-items: center; */
 }
-
+/* note to set margin-bottom to 9.6rem */
 .grid {
   display: grid;
   column-gap: 6.4rem;
   row-gap: 9.6rem;
+  /* margin-bottom: 9.6rem; */
   /* grid-template-columns: repeat(2, 1fr); */
   /* (2, 1fr) is the same as write (1fr, 1fr) */
+}
+
+/* note but the last child of the element is always 0 
+if that element have only 1 child it still count as a last 
+child and a first child*/
+/* .grid:last-child {
+  margin-bottom: 0;
+} */
+
+/* note or can use this trick if that grid is not last child 
+it add 9.6rem to margin-buttom (and one child onlt still count as first child and last child
+so this 9.6rem value will not get add) */
+.grid:not(:last-child) {
+  margin-bottom: 9.6rem;
 }
 
 .grid--2-cols {

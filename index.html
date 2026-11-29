@@ -165,12 +165,15 @@
         <!-- note meal grid parent -->
         <div class="container grid grid--3-cols margin-bottom-md">
           <!--note each meal div -->
+          <!-- note no padding to this meal class
+           bcuz want full image -->
           <div class="meal">
             <img
               class="meal-img"
               src="img/meals/meal-1.jpg"
               alt="japenese gyozas"
             />
+            <!-- note this meal-content as padding to make it look more organize -->
             <div class="meal-content">
               <div class="meal-tags">
                 <span class="tag tag--vegetarian">Vegetarian</span>
@@ -401,7 +404,7 @@
         <!-- note Container & Grid div -->
         <div class="container grid grid--2-cols">
           <!-- note Plan 1 -->
-          <div class="pricing-plan">
+          <div class="pricing-plan pricing-plan--starter">
             <header class="plan-header">
               <p class="plan-name">Starter</p>
               <p class="plan-price"><span>$</span>399</p>
@@ -415,19 +418,23 @@
               </li>
               <li class="list-item">
                 <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
-                ><span>Order times are between 11am and 9pm</span>
+                ><span>Order from 11am to 9pm</span>
               </li>
               <li class="list-item">
                 <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
                 ><span>Delivery is free</span>
+              </li>
+              <li class="list-item">
+                <ion-icon class="list-icon" name="close-outline"></ion-icon></ion-icon
+                ><span></span>
               </li>
             </ul>
             <div class="plan-sign-up">
               <a href="#" class="btn btn--full">Start Eating Well</a>
             </div>
           </div>
-          <!-- Plan 2 -->
-          <div class="pricing-plan">
+          <!-- note Plan 2 -->
+          <div class="pricing-plan pricing-plan--complete">
             <header class="plan-header">
               <p class="plan-name">Complete</p>
               <p class="plan-price"><span>$</span>649</p>
@@ -437,11 +444,11 @@
             <ul class="list">
               <li class="list-item">
                 <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
-                ><span>2 meals 2 per day</span>
+                ><span><strong>2 meals</strong> 2 per day</span>
               </li>
               <li class="list-item">
                 <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
-                ><span>Order 24/7</span>
+                ><span>Order <strong>24/7</strong></span>
               </li>
               <li class="list-item">
                 <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
@@ -456,6 +463,13 @@
               <a href="#" class="btn btn--full">Start Eating Well</a>
             </div>
           </div>
+        </div>
+        <!-- note features -->
+        <div class="container grid grid--4-cols">
+          <div class="feature">feature 1</div>
+          <div class="feature">feature 2</div>
+          <div class="feature">feature 3</div>
+          <div class="feature">feature 4</div>
         </div>
       </section>
     </main>
