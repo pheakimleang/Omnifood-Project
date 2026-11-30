@@ -595,23 +595,10 @@
   box-shadow: 0 0 0 0.8rem rgb(253, 242, 233, 0.5);
 }
 
-/* BACKGROUND COLOR VIEW FOR TEST GRID SETUP*/
-/* note */
-/* .section-how div div {
-  padding: 100px;
-  font-size: 50px;
-  background-color: #333;
-} */
+/* ****************************** */
+/* FOOTER */
+/* ****************************** */
 
-/* .section-how .container div:nth-child(1) {
-  background-color: aqua;
+.footer {
+  padding: 9.6rem 0;
 }
-.section-how .container div:nth-child(2) {
-  background-color: blue;
-}
-.section-how .container div:nth-child(3) {
-  background-color: violet;
-}
-.section-how .container div:nth-child(4) {
-  background-color: yellow;
-} */
