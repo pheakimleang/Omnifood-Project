@@ -165,7 +165,8 @@ so this 9.6rem value will not get add) */
 }
 
 /* BUTTON */
-
+/* ************* */
+.btn,
 .btn:link,
 .btn:visited {
   display: inline-block;
@@ -178,6 +179,10 @@ so this 9.6rem value will not get add) */
   border-radius: 9px;
   /* put transition on the original state */
   transition: all 0.3s ease-in-out;
+  /* note only necessary for .btn */
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 .btn--full:link,
@@ -205,6 +210,18 @@ so this 9.6rem value will not get add) */
   box-shadow: inset 0 0 0 3px #fff;
   /* the inset mean the shadow will be add to inside
   instead of outside */
+}
+
+.btn--form {
+  background-color: #45260a;
+  color: #fdf2e9;
+  align-self: end;
+  padding: 1.2rem;
+}
+
+.btn--form:hover {
+  background-color: #fff;
+  color: #555;
 }
 
 .link:link,
@@ -245,6 +262,14 @@ so this 9.6rem value will not get add) */
   width: 3rem;
   height: 3rem;
   color: #e67e22;
+}
+
+/* note modify the focus state globally */
+*:focus {
+  outline: none;
+  /* outline: 4px dotted #e67e22; */
+  /* outline-offset: 8px; */
+  box-shadow: 0 0 0 0.8rem rgb(230, 126, 34, 0.5);
 }
 
 /* HELPER/SETTING CLASSES */
