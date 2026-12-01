@@ -1,0 +1,13 @@
+/* note rem and em do NOT depend on html font-size in media queries! */
+/* instead, 1rem = 1em = 16px */
+/* 1350px / 16px = 84.37 (84 round values)*/
+
+/* ****************************** */
+/* BELOW 1344px (smaller desktops)*/
+/* ****************************** */
+
+@media (max-width: 84em) {
+  .hero {
+    max-width: 120rem;
+  }
+}
