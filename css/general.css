@@ -261,6 +261,7 @@ so this 9.6rem value will not get add) */
   display: flex;
   align-items: center;
   gap: 1.6rem;
+  line-height: 1.2;
 }
 
 .list-icon {
