@@ -76,6 +76,7 @@
   color: #333;
 }
 
+/* note by default hide the close icon only show the menu one */
 .icon-mobile-nav[name="close-outline"] {
   display: none;
 }

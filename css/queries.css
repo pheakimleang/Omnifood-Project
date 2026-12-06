@@ -128,13 +128,17 @@
   }
 
   /* ****************************** */
-  /* MOBILE */
+  /* MOBILE NAVIGATION*/
   /* ****************************** */
 
   .btn-mobile-nav {
     display: block;
+    /*note z-index property that controls which element
+    appears in front of or behind another element when they overlap*/
+    z-index: 9999;
   }
 
+  /*note hide main-nav in header only show the menu button */
   .main-nav {
     background-color: rgba(255, 255, 255, 0.97);
     position: absolute;
@@ -164,20 +168,20 @@
     /* 3. hide it from screen readers */
     visibility: hidden;
   }
-
+  /* note when a class "nav-open" added to header do this */
   .nav-open .main-nav {
     opacity: 1;
     pointer-events: auto;
     visibility: visible;
     transform: translateX(0);
   }
-
-  .nav-open .icon-mobile-nav[name="close-outline"] {
-    display: block;
-  }
-
+  /* note then hide the menu icon and show the close icon */
   .nav-open .icon-mobile-nav[name="menu-outline"] {
     display: none;
+  }
+  /* note by default this close icon is display=none */
+  .nav-open .icon-mobile-nav[name="close-outline"] {
+    display: block;
   }
 
   .main-nav-list {
