@@ -63,6 +63,8 @@ html {
   /* percentage of user font size setting */
   font-size: 62.5%;
   overflow-x: hidden;
+  /* note write in js instead */
+  /* scroll-behavior: smooth; */
 }
 
 body {
