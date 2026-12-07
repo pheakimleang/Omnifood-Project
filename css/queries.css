@@ -135,7 +135,7 @@
     display: block;
     /*note z-index property that controls which element
     appears in front of or behind another element when they overlap*/
-    z-index: 9999;
+    z-index: 100;
   }
 
   /*note hide main-nav in header only show the menu button */

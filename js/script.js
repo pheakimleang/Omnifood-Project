@@ -41,3 +41,28 @@ allLinks.forEach(function (eachLink) {
     }
   });
 });
+
+//note sticky navigation apear after header
+const sectionHeroEl = document.querySelector(".section-hero");
+console.log(sectionHeroEl);
+
+const observer = new IntersectionObserver(
+  function (entries) {
+    const ent = entries[0];
+    console.log(ent);
+    if (ent.isIntersecting === false) {
+      document.body.classList.add("sticky");
+    }
+    if (ent.isIntersecting === true) {
+      document.body.classList.remove("sticky");
+    }
+  },
+  {
+    // in the view port
+    // note threshhold: 0 as soon hero section move out of the view port
+    root: null,
+    threshold: 0,
+    rootMargin: "-80px",
+  },
+);
+observer.observe(sectionHeroEl);
