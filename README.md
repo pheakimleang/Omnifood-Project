@@ -4,9 +4,7 @@ A responsive food subscription landing page built while learning frontend develo
 
 ## Preview
 
-![Omnifood Demo](./preview/omnifood-demo.gif)
-
-[Live Demo](https://food-reiy.netlify.app/)
+[Live Demo](https://reiyfood.vercel.app/)
 
 ## What I Practiced
 
